@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424085967468",
+    "project_id": "flutterapp-ccfaa",
+    "storage_bucket": "flutterapp-ccfaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424085967468:android:442e02cfc27baecd8a7e49",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeIZh2HByBCd33n0iZpdabKXrfhErUfeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
